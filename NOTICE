@@ -1,0 +1,17 @@
+RtlSdrKit
+Copyright 2026 the RtlSdrKit authors.
+
+This product includes software ported from webrtlsdr (https://github.com/jtarrio/webrtlsdr),
+files src/rtlsdr/rtlcom.ts, rtl2832u.ts, r8xx.ts, r820t.ts and r828d.ts:
+    Copyright 2024 Jacobo Tarrio Barreiro. All rights reserved.
+    Copyright 2013 Google Inc. All rights reserved.
+    Licensed under the Apache License, Version 2.0.
+
+Changes made in this port: translated from TypeScript to Swift; made synchronous over an abstract USB
+transport; restructured (one tuner class for R820T/R820T2/R828D); added a libusb transport and a mock dongle.
+
+webrtlsdr's own acknowledgement, reproduced here: "Kudos and thanks to the RTL-SDR project
+(http://sdr.osmocom.org/trac/wiki/rtl-sdr) for figuring out the magic numbers needed to drive the USB tuner."
+
+At run time this package can load libusb-1.0 (https://libusb.info), which is licensed separately under the
+GNU Lesser General Public License, version 2.1. libusb is not part of this package.
